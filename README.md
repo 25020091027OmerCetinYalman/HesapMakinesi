@@ -1,0 +1,3 @@
+Bu çalışma, Java programlama dilinin mantıksal işlem yeteneklerini ve Swing kütüphanesinin görsel arayüz imkanlarını bir araya getirdiğim profesyonel bir Hesap Makinesi projesidir. Temel matematiksel operasyonları kullanıcı dostu bir panel üzerinden sunan bu uygulama, yazılım geliştirme sürecindeki algoritma kurma ve olay tabanlı programlama (event-handling) yetkinliklerimi yansıtmaktadır.
+
+Uygulama içerisinde; toplama, çıkarma, çarpma ve bölme gibi temel aritmetik işlemlerin yanı sıra, kullanıcı hatalarını minimize eden kontrol mekanizmaları yer almaktadır. Modern hesap makinelerinin kullanım standartlarına uygun olarak tasarladığım bu arayüz, hem fonksiyonelliği hem de estetik görünümü bir arada sunmayı amaçlamaktadır.
